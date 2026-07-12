@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Nomad Systems | Network Core</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Cyberpunk Typography -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Fira+Code:wght@400;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Grid Effect -->
+    <div class="grid-overlay"></div>
+
+    <header>
+        <div class="glitch-container">
+            <span class="bracket-left">[</span>
+            <h1 class="logo-text" data-text="DIGITAL NOMAD SYSTEMS">DIGITAL NOMAD SYSTEMS</h1>
+            <span class="bracket-right">]▊</span>
+        </div>
+        <p class="subtitle">MULTI-MEDIA // ARTIFICIAL INTELLIGENCE CORE</p>
+    </header>
+
+    <main class="terminal-grid">
+        <!-- Module 1: Status -->
+        <section class="module">
+            <div class="module-header">SYSTEM_STATUS</div>
+            <div class="module-content">
+                <p><span class="neon-text">● CORE:</span> ONLINE</p>
+                <p><span class="neon-text">● DAEMONS:</span> DEPLOYED [3/3]</p>
+                <p><span class="neon-text">● SUBNET:</span> SECURE</p>
+            </div>
+        </section>
+
+        <!-- Module 2: Terminal Console -->
+        <section class="module console-module">
+            <div class="module-header">NETRUNNER_CONSOLE</div>
+            <div class="module-content">
+                <div class="console-log" id="consoleLog">
+                    <p class="cyan-log">> Initializing breach protocol...</p>
+                    <p class="magenta-log">> Bypass complete. Icebreaker active.</p>
+                </div>
+                <div class="input-line">
+                    <span>></span>
+                    <input type="text" id="terminalInput" placeholder="Enter command (try 'help', 'breach', 'clear')..." autofocus>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
