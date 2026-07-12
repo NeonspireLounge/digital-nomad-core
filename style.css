@@ -1,0 +1,159 @@
+:root {
+    --bg-color: #050508;
+    --card-bg: #0d0d14;
+    --neon-cyan: #00f0ff;
+    --neon-magenta: #ff0055;
+    --text-white: #ffffff;
+    --text-dim: #8fa0a6;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    font-family: 'Fira Code', monospace;
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+/* Tech Digital Grid Overlay */
+.grid-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-linear: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    background-size: 100% 4px, 6px 100%;
+    z-index: 999;
+    pointer-events: none;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px 20px 20px;
+}
+
+/* Framed Bracket Layout */
+.glitch-container {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+}
+
+.logo-text {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: 6px;
+    margin: 0;
+    position: relative;
+    text-shadow: 2px 0 0 var(--neon-magenta), -2px 0 0 var(--neon-cyan);
+}
+
+.bracket-left, .bracket-right {
+    color: var(--neon-cyan);
+    font-size: 3rem;
+    font-weight: 300;
+    text-shadow: 0 0 10px var(--neon-cyan);
+    margin: 0 20px;
+    animation: twitch 3s infinite;
+}
+
+.subtitle {
+    color: var(--text-dim);
+    letter-spacing: 4px;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+
+/* Responsive Structural Layout Grid */
+.terminal-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Cyberpunk Module Design */
+.module {
+    background-color: var(--card-bg);
+    border: 1px solid #1a1a26;
+    border-left: 4px solid var(--neon-magenta);
+    position: relative;
+}
+
+.module-header {
+    background-color: #11111a;
+    padding: 10px 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #1a1a26;
+    color: var(--neon-cyan);
+}
+
+.module-content {
+    padding: 20px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.neon-text {
+    color: var(--neon-cyan);
+}
+
+/* Active Interactive Console Window */
+.console-module {
+    border-left: 4px solid var(--neon-cyan);
+}
+
+.console-log {
+    height: 150px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.cyan-log { color: var(--neon-cyan); }
+.magenta-log { color: var(--neon-magenta); }
+
+.input-line {
+    display: flex;
+    align-items: center;
+    background: #050508;
+    padding: 10px;
+    border: 1px solid #1a1a26;
+}
+
+.input-line span {
+    color: var(--neon-cyan);
+    margin-right: 10px;
+}
+
+#terminalInput {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    width: 100%;
+    outline: none;
+}
+
+/* Visual Micro-Glitch Keyframes */
+@keyframes twitch {
+    0% { transform: skew(0deg); }
+    95% { transform: skew(0deg); }
+    96% { transform: skew(4deg); opacity: 0.8; }
+    97% { transform: skew(-4deg); }
+    98% { transform: skew(0deg); }
+}
+
+@media (max-width: 768px) {
+    .terminal-grid { grid-template-columns: 1fr; }
+    .logo-text { font-size: 1.5rem; }
+    .bracket-left, .bracket-right { font-size: 1.8rem; }
+}
